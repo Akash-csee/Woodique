@@ -1,0 +1,2604 @@
+/* =====================================================
+   GLOBAL RESPONSIVE RULES
+   ===================================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+
+/* =====================================================
+   TABLET / SMALL LAPTOP
+   Max width: 1100px
+   ===================================================== */
+
+@media (max-width: 1100px) {
+
+    #Page1 {
+        width: 100%;
+    }
+
+    #UpperBgImg {
+        width: 100%;
+    }
+
+    #navbar {
+        width: calc(100% - 40px);
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+
+    #HeaderSpace {
+        width: calc(100% - 40px);
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+
+    .TopImage {
+        width: calc(100% - 40px);
+        margin-left: 20px;
+    }
+
+    #BodyBg {
+        width: 100%;
+    }
+
+    #BodySection {
+        width: calc(100% - 40px);
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+
+    #FooterSection {
+        width: calc(100% - 40px);
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+
+    #LeftContent {
+        width: 68%;
+    }
+
+    #RightSidebar {
+        width: 32%;
+    }
+
+    #ProductGrid {
+        width: calc(100% - 50px);
+    }
+
+    #BrowseMore {
+        width: calc(100% - 60px);
+    }
+
+    #AboutFurniture {
+        width: calc(100% - 50px);
+    }
+
+    #ContactInfo,
+    #ContactForm {
+        width: calc(100% - 50px);
+    }
+}
+
+
+/* =====================================================
+   TABLET
+   Max width: 800px
+   ===================================================== */
+
+@media (max-width: 800px) {
+
+    /* ================= HEADER ================= */
+
+    #UpperBgImg {
+        height: auto;
+        padding-bottom: 15px;
+    }
+
+
+    /* ================= LOGO ================= */
+
+    #Logo {
+        width: 100%;
+        margin-left: 0;
+        margin-top: 20px;
+        text-align: center;
+    }
+
+    #Logo p {
+        letter-spacing: 5px;
+    }
+
+
+    /* ================= NAVBAR ================= */
+
+    #navbar {
+        height: auto;
+        margin-top: 20px;
+        padding: 10px;
+
+        flex-direction: column;
+    }
+
+    #navbar ul {
+        width: 100%;
+        height: auto;
+
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    #navbar ul li {
+        height: 35px;
+
+        margin-left: 0;
+        padding: 0 15px;
+
+        min-width: 0;
+    }
+
+    #searchBox {
+        width: 90%;
+        margin: 10px auto 0;
+    }
+
+
+    /* ================= TOP IMAGE ================= */
+
+    .TopImage {
+        height: auto;
+        aspect-ratio: 1120 / 322.68;
+    }
+
+
+    /* ================= BODY ================= */
+
+    #BodySection {
+        display: flex;
+        flex-direction: column;
+    }
+
+    #LeftContent {
+        width: 100%;
+        float: none;
+    }
+
+    #RightSidebar {
+        width: 100%;
+        float: none;
+        min-height: auto;
+    }
+
+
+    /* ================= SIDEBAR ================= */
+
+    #SidebarCategory,
+    #SidebarServices,
+    #CustomerReviews {
+        width: calc(100% - 50px);
+
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+
+    /* ================= FOOTER ================= */
+
+    #FooterSection {
+        height: auto;
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .footer-box {
+        width: 100%;
+    }
+
+    .contact-box {
+        padding-left: 0;
+    }
+
+
+    /* ================= BOTTOM FOOTER ================= */
+
+    #BottomFooter {
+        width: calc(100% - 40px);
+
+        height: auto;
+
+        padding: 20px 0;
+
+        flex-direction: column;
+        gap: 10px;
+
+        text-align: center;
+    }
+}
+
+
+/* =====================================================
+   MOBILE
+   Max width: 600px
+   ===================================================== */
+
+@media (max-width: 600px) {
+
+    /* =================================================
+       GLOBAL MOBILE
+       ================================================= */
+
+    body {
+        overflow-x: hidden;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+
+    /* =================================================
+       PAGE
+       ================================================= */
+
+    #Page1 {
+        width: 100%;
+        min-height: 0;
+
+        border: none;
+
+        overflow-x: hidden;
+    }
+
+    #BodyBg {
+        width: 100%;
+        height: auto;
+
+        overflow-x: hidden;
+    }
+
+
+    /* =================================================
+       HEADER
+       ================================================= */
+
+    #UpperBgImg {
+        width: 100%;
+        height: auto;
+
+        min-height: 0;
+    }
+
+
+    /* =================================================
+       LOGO
+       ================================================= */
+
+    #Logo {
+        width: 100%;
+
+        margin-left: 0;
+        margin-top: 20px;
+
+        text-align: center;
+    }
+
+    #Logo h1 {
+        font-size: 36px;
+        letter-spacing: 1px;
+    }
+
+    #Logo p {
+        font-size: 10px;
+        letter-spacing: 5px;
+    }
+
+
+    /* =================================================
+       NAVBAR
+       ================================================= */
+
+    #navbar {
+        width: calc(100% - 20px);
+
+        height: auto;
+
+        margin-left: 10px;
+        margin-right: 10px;
+        margin-top: 15px;
+
+        padding: 8px;
+
+        display: block;
+
+        border-radius: 20px;
+
+        overflow: hidden;
+    }
+
+
+    #navbar ul {
+        width: 100%;
+        height: auto;
+
+        display: grid;
+
+        grid-template-columns: 1fr 1fr;
+
+        flex: none;
+    }
+
+
+    #navbar ul li {
+        width: 100%;
+        min-width: 0;
+
+        height: 50px;
+
+        margin: 0;
+        padding: 0;
+
+        display: flex;
+
+        justify-content: center;
+        align-items: center;
+
+        box-sizing: border-box;
+
+        overflow: hidden;
+    }
+
+
+    #navbar ul li a {
+        width: 100%;
+
+        font-size: 13px;
+
+        text-align: center;
+
+        white-space: normal;
+
+        overflow-wrap: break-word;
+        word-break: normal;
+    }
+
+
+    /* =================================================
+       SEARCH BOX
+       ================================================= */
+
+    #searchBox {
+        width: calc(100% - 30px);
+
+        height: 38px;
+
+        margin: 10px 15px 15px;
+
+        box-sizing: border-box;
+    }
+
+
+    #searchBox input {
+        min-width: 0;
+        font-size: 12px;
+    }
+
+
+    /* =================================================
+       HEADER SPACE
+       ================================================= */
+
+    #HeaderSpace {
+        width: calc(100% - 20px);
+
+        margin-left: 10px;
+        margin-right: 10px;
+    }
+
+
+    /* =================================================
+       TOP IMAGE
+       ================================================= */
+
+    .TopImage {
+        width: calc(100% - 20px);
+
+        height: auto;
+
+        margin-left: 10px;
+
+        aspect-ratio: 1120 / 322.68;
+
+        background-size: cover;
+        background-position: center;
+    }
+
+
+    /* =================================================
+       BODY SECTION
+       ================================================= */
+
+    #BodySection {
+        width: calc(100% - 20px);
+
+        margin-left: 10px;
+        margin-right: 10px;
+
+        min-height: 0;
+
+        display: flex;
+        flex-direction: column;
+
+        overflow: hidden;
+    }
+
+
+    /* =================================================
+       LEFT CONTENT
+       ================================================= */
+
+    #LeftContent {
+        width: 100%;
+
+        float: none;
+
+        padding-bottom: 30px;
+
+        box-sizing: border-box;
+    }
+
+
+    #LeftContent h2 {
+        width: auto;
+        max-width: calc(100% - 40px);
+
+        margin-left: 20px;
+        margin-right: 20px;
+
+        font-size: 28px;
+
+        line-height: 1.2;
+
+        overflow-wrap: anywhere;
+    }
+
+
+    #LeftContent p {
+        width: auto;
+        max-width: calc(100% - 40px);
+
+        margin-left: 20px;
+        margin-right: 20px;
+
+        font-size: 15px;
+
+        line-height: 1.6;
+
+        overflow-wrap: anywhere;
+    }
+
+
+    /* =================================================
+       ABOUT FURNITURE
+       ================================================= */
+
+    #AboutFurniture {
+        width: calc(100% - 40px);
+
+        max-width: 100%;
+
+        margin: 25px 20px;
+
+        box-sizing: border-box;
+    }
+
+
+    #AboutFurniture p {
+        width: 100%;
+
+        max-width: 100%;
+
+        margin-left: 0;
+        margin-right: 0;
+
+        font-size: 15px;
+
+        line-height: 1.7;
+
+        overflow-wrap: anywhere;
+    }
+
+
+    #AboutFurniture ul {
+        margin-left: 20px;
+        margin-right: 10px;
+
+        padding-left: 0;
+    }
+
+
+    #AboutFurniture li {
+        font-size: 15px;
+
+        overflow-wrap: anywhere;
+    }
+
+
+    #AboutFurniture a {
+        margin-left: 0;
+
+        font-size: 15px;
+    }
+
+
+    /* =================================================
+       SOFA / MAIN IMAGE
+       ================================================= */
+
+    #sofa {
+        width: calc(100% - 40px);
+
+        height: auto;
+
+        margin: 20px;
+
+        box-sizing: border-box;
+    }
+
+
+    #sofa img {
+        width: 100%;
+
+        height: auto;
+
+        display: block;
+
+        object-fit: cover;
+    }
+
+
+    /* =================================================
+       COLLECTIONS
+       ================================================= */
+
+    #Collections {
+        width: calc(100% - 40px);
+
+        margin: 30px 20px;
+
+        box-sizing: border-box;
+    }
+
+
+    #Collections h2 {
+        width: auto;
+        max-width: 100%;
+
+        margin-left: 0;
+        margin-right: 0;
+
+        font-size: 28px;
+
+        line-height: 1.2;
+
+        overflow-wrap: anywhere;
+    }
+
+
+    #Collections p {
+        width: auto;
+        max-width: 100%;
+
+        margin-left: 0;
+        margin-right: 0;
+
+        font-size: 15px;
+
+        line-height: 1.6;
+
+        overflow-wrap: anywhere;
+    }
+
+
+    #CollectionCards {
+        display: grid;
+
+        grid-template-columns: 1fr 1fr;
+
+        gap: 20px;
+    }
+
+
+    .card {
+        width: 100%;
+        min-width: 0;
+    }
+
+
+    .card img {
+        width: 100%;
+
+        height: auto;
+
+        aspect-ratio: 1 / 1;
+
+        object-fit: cover;
+    }
+
+
+    .card h3 {
+        font-size: 16px;
+
+        overflow-wrap: anywhere;
+    }
+
+
+    /* =================================================
+       BROWSE MORE
+       ================================================= */
+
+    #BrowseMore {
+        width: calc(100% - 40px);
+
+        height: auto;
+
+        margin: 30px 20px;
+
+        padding-top: 20px;
+
+        display: flex;
+
+        flex-wrap: wrap;
+
+        gap: 15px;
+
+        box-sizing: border-box;
+    }
+
+
+    #BrowseMore p {
+        font-size: 13px;
+    }
+
+
+    /* =================================================
+       SHOP PRODUCT GRID
+       ================================================= */
+
+    #ProductGrid {
+        width: calc(100% - 40px);
+
+        margin-left: 20px;
+        margin-right: 20px;
+
+        display: grid;
+
+        grid-template-columns: 1fr 1fr;
+
+        gap: 20px 12px;
+    }
+
+
+    .product-card {
+        width: 100%;
+
+        min-width: 0;
+    }
+
+
+    .product-card img {
+        width: 100%;
+
+        height: auto;
+
+        aspect-ratio: 1.5;
+
+        object-fit: cover;
+    }
+
+
+    .product-card h3,
+    .product-card p {
+        overflow-wrap: anywhere;
+    }
+
+
+    /* =================================================
+       CONTACT PAGE
+       ================================================= */
+
+    #ContactInfo,
+    #ContactForm {
+        width: calc(100% - 40px);
+
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+
+
+    .form-row {
+        width: 100%;
+
+        flex-direction: column;
+
+        gap: 0;
+    }
+
+
+    .form-row .form-group {
+        width: 100%;
+    }
+
+
+    input,
+    textarea,
+    select {
+        width: 100%;
+
+        max-width: 100%;
+
+        box-sizing: border-box;
+    }
+
+
+    /* =================================================
+       COLLECTION PAGE
+       ================================================= */
+
+    .collection-item {
+        width: calc(100% - 40px) !important;
+
+        margin-left: 20px;
+
+        flex-direction: column;
+
+        gap: 15px;
+    }
+
+
+    .collection-item img {
+        width: 100%;
+
+        height: 200px;
+
+        object-fit: cover;
+    }
+
+
+    /* =================================================
+       RIGHT SIDEBAR
+       ================================================= */
+
+    #RightSidebar {
+        width: 100%;
+
+        float: none;
+
+        min-height: auto;
+
+        padding-bottom: 20px;
+
+        box-sizing: border-box;
+    }
+
+
+    #SidebarCategory,
+    #SidebarServices,
+    #CustomerReviews {
+        width: calc(100% - 40px);
+
+        margin-left: 20px;
+        margin-right: 20px;
+
+        box-sizing: border-box;
+    }
+
+
+    #SidebarCategory h2,
+    #SidebarServices h2,
+    #CustomerReviews h2 {
+        font-size: 27px;
+
+        line-height: 1.2;
+
+        overflow-wrap: anywhere;
+    }
+
+
+    #SidebarCategory li {
+        margin-bottom: 14px;
+    }
+
+
+    #SidebarCategory a {
+        font-size: 15px;
+    }
+
+
+    .service h4 {
+        font-size: 16px;
+    }
+
+
+    .service p {
+        font-size: 13px;
+
+        line-height: 1.6;
+    }
+
+
+    .review-text {
+        font-size: 14px;
+
+        line-height: 22px;
+    }
+
+
+    /* =================================================
+       FOOTER
+       ================================================= */
+
+    #FooterSection {
+        width: calc(100% - 20px);
+
+        height: auto;
+
+        margin: 20px 10px 0;
+
+        padding: 30px 20px;
+
+        border-radius: 20px;
+
+        display: flex;
+
+        flex-direction: column;
+
+        gap: 30px;
+
+        box-sizing: border-box;
+    }
+
+
+    .footer-box {
+        width: 100%;
+
+        margin-bottom: 0;
+    }
+
+
+    .footer-box h2 {
+        font-size: 28px;
+
+        margin-bottom: 18px;
+
+        overflow-wrap: anywhere;
+    }
+
+
+    .footer-box p {
+        font-size: 15px;
+
+        line-height: 1.7;
+
+        overflow-wrap: anywhere;
+    }
+
+
+    .contact-box {
+        padding-left: 0;
+
+        box-sizing: border-box;
+    }
+
+
+    /* =================================================
+       FOOTER GALLERY
+       ================================================= */
+
+    #Gallery {
+        display: grid;
+
+        grid-template-columns: repeat(3, 60px);
+
+        gap: 8px;
+    }
+
+
+    #Gallery img {
+        width: 60px;
+
+        height: 60px;
+
+        object-fit: cover;
+    }
+
+
+    /* =================================================
+       BOTTOM FOOTER
+       ================================================= */
+
+    #BottomFooter {
+        width: calc(100% - 40px);
+
+        height: auto;
+
+        margin: 0 20px;
+
+        padding: 20px 0;
+
+        display: flex;
+
+        flex-direction: column;
+
+        gap: 10px;
+
+        text-align: center;
+    }
+
+
+    #BottomFooter p {
+        font-size: 12px;
+
+        overflow-wrap: anywhere;
+    }
+
+
+    #BottomFooter a {
+        overflow-wrap: anywhere;
+    }
+}
+@media (max-width: 600px) {
+
+    html,
+    body {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: hidden;
+    }
+
+    #Page1,
+    #UpperBgImg,
+    #BodyBg {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: hidden;
+    }
+
+    /* NAVBAR */
+
+    #navbar {
+        width: calc(100% - 20px);
+        max-width: calc(100% - 20px);
+
+        margin-left: 10px;
+        margin-right: 10px;
+
+        overflow: hidden;
+    }
+
+    #navbar ul {
+        width: 100%;
+        max-width: 100%;
+
+        grid-template-columns: 1fr 1fr;
+    }
+
+    #navbar ul li {
+        width: 100%;
+        max-width: 100%;
+
+        padding: 0;
+        margin: 0;
+
+        overflow: hidden;
+    }
+
+    #navbar ul li a {
+        display: block;
+
+        width: 100%;
+
+        text-align: center;
+
+        white-space: normal;
+        overflow-wrap: anywhere;
+    }
+
+    /* SEARCH */
+
+    #searchBox {
+        width: calc(100% - 30px);
+        max-width: calc(100% - 30px);
+
+        margin-left: 15px;
+        margin-right: 15px;
+    }
+
+    /* TOP IMAGE */
+
+    .TopImage {
+        width: calc(100% - 20px);
+        max-width: calc(100% - 20px);
+
+        margin-left: 10px;
+        margin-right: 10px;
+
+        overflow: hidden;
+    }
+
+    /* BODY */
+
+    #BodySection {
+        width: calc(100% - 20px);
+        max-width: calc(100% - 20px);
+
+        margin-left: 10px;
+        margin-right: 10px;
+
+        overflow: hidden;
+    }
+
+    #LeftContent,
+    #RightSidebar {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    /* ALL TEXT */
+
+    #LeftContent h2,
+    #LeftContent p,
+    #AboutFurniture,
+    #Collections,
+    #CustomerReviews,
+    #SidebarCategory,
+    #SidebarServices {
+        max-width: 100%;
+        overflow-wrap: anywhere;
+        word-wrap: break-word;
+    }
+
+    /* COLLECTION CARDS */
+
+    #CollectionCards {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .card {
+        min-width: 0;
+        max-width: 100%;
+    }
+
+    .card img {
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 600px) {
+
+    /* =========================
+       BASIC MOBILE RESET
+    ========================= */
+
+    html,
+    body {
+        width: 100%;
+        max-width: 100%;
+        margin: 0;
+        padding: 0;
+        overflow-x: hidden;
+    }
+
+    *,
+    *::before,
+    *::after {
+        box-sizing: border-box;
+        max-width: 100%;
+    }
+
+
+    /* =========================
+       MAIN PAGE
+    ========================= */
+
+    #Page1 {
+        width: 100%;
+        max-width: 100%;
+        margin: 0;
+        border: none;
+        overflow-x: hidden;
+    }
+
+    #BodyBg {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: hidden;
+    }
+
+
+    /* =========================
+       HEADER
+    ========================= */
+
+    #UpperBgImg {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        min-height: 0;
+        overflow: hidden;
+    }
+
+
+    /* =========================
+       LOGO
+    ========================= */
+
+    #Logo {
+        width: 100%;
+        max-width: 100%;
+
+        margin: 20px 0 15px;
+
+        text-align: center;
+    }
+
+    #Logo h1 {
+        font-size: 36px;
+        letter-spacing: 1px;
+    }
+
+    #Logo p {
+        font-size: 10px;
+        letter-spacing: 5px;
+    }
+
+
+    /* =========================
+       NAVBAR
+    ========================= */
+
+    #navbar {
+        width: calc(100% - 20px);
+        max-width: calc(100% - 20px);
+
+        height: auto;
+
+        margin: 10px;
+
+        padding: 0;
+
+        display: block;
+
+        border-radius: 20px;
+
+        overflow: hidden;
+    }
+
+    #navbar ul {
+        width: 100%;
+        height: auto;
+
+        margin: 0;
+        padding: 0;
+
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    #navbar ul li {
+        width: 100%;
+        height: 55px;
+
+        margin: 0;
+        padding: 0;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        border-right: 1px solid #E7E7E7;
+        border-bottom: 1px solid #E7E7E7;
+    }
+
+    #navbar ul li a {
+        display: block;
+
+        width: 100%;
+
+        text-align: center;
+
+        font-size: 13px;
+
+        white-space: normal;
+        overflow-wrap: break-word;
+    }
+
+
+    /* =========================
+       SEARCH BOX
+    ========================= */
+
+    #searchBox {
+        width: calc(100% - 30px);
+        max-width: calc(100% - 30px);
+
+        height: 38px;
+
+        margin: 15px;
+
+        display: flex;
+    }
+
+    #searchBox input {
+        width: 100%;
+        min-width: 0;
+
+        font-size: 13px;
+    }
+
+
+    /* =========================
+       HEADER SPACE
+    ========================= */
+
+    #HeaderSpace {
+        width: 100%;
+        height: 5px;
+
+        margin: 0;
+    }
+
+
+    /* =========================
+       TOP IMAGE
+    ========================= */
+
+    .TopImage {
+        width: calc(100% - 20px);
+        max-width: calc(100% - 20px);
+
+        height: auto;
+        aspect-ratio: 1120 / 322.68;
+
+        margin: 0 10px;
+
+        background-size: cover;
+        background-position: center;
+
+        overflow: hidden;
+    }
+
+
+    /* =========================
+       BODY SECTION
+    ========================= */
+
+    #BodySection {
+        width: calc(100% - 20px);
+        max-width: calc(100% - 20px);
+
+        min-height: 0;
+
+        margin: 0 10px;
+
+        overflow: hidden;
+    }
+
+
+    /* =========================
+       LEFT + RIGHT CONTENT
+    ========================= */
+
+    #LeftContent,
+    #RightSidebar {
+        width: 100%;
+        max-width: 100%;
+
+        height: auto;
+
+        float: none;
+
+        overflow: hidden;
+    }
+
+
+    /* =========================
+       LEFT CONTENT
+    ========================= */
+
+    #LeftContent h2 {
+        max-width: calc(100% - 40px);
+
+        margin: 25px 20px 10px;
+
+        font-size: 28px;
+
+        overflow-wrap: break-word;
+    }
+
+    #LeftContent > p {
+        max-width: calc(100% - 40px);
+
+        margin: 5px 20px;
+
+        font-size: 14px;
+        line-height: 1.6;
+
+        overflow-wrap: break-word;
+    }
+
+
+    /* =========================
+       SOFA IMAGE
+    ========================= */
+
+    #sofa {
+        width: calc(100% - 40px);
+        max-width: calc(100% - 40px);
+
+        height: auto;
+
+        margin: 20px;
+    }
+
+    #sofa img {
+        width: 100%;
+        height: auto;
+
+        display: block;
+    }
+
+
+    /* =========================
+       ABOUT FURNITURE
+    ========================= */
+
+    #AboutFurniture {
+        width: calc(100% - 40px);
+        max-width: calc(100% - 40px);
+
+        margin: 20px;
+
+        padding-bottom: 20px;
+    }
+
+    #AboutFurniture p {
+        width: 100%;
+        max-width: 100%;
+
+        font-size: 15px;
+        line-height: 1.7;
+
+        margin: 0 0 15px;
+
+        overflow-wrap: break-word;
+    }
+
+    #AboutFurniture ul {
+        width: 100%;
+        max-width: 100%;
+
+        margin-left: 0;
+    }
+
+    #AboutFurniture li {
+        font-size: 15px;
+
+        overflow-wrap: break-word;
+    }
+
+    #AboutFurniture a {
+        margin-left: 0;
+    }
+
+
+    /* =========================
+       COLLECTIONS
+    ========================= */
+
+    #Collections {
+        width: calc(100% - 40px);
+        max-width: calc(100% - 40px);
+
+        margin: 25px 20px;
+    }
+
+    #Collections h2 {
+        font-size: 28px;
+    }
+
+    #Collections p {
+        font-size: 15px;
+        line-height: 1.6;
+    }
+
+    #CollectionCards {
+        width: 100%;
+        max-width: 100%;
+
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+
+        gap: 15px;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 100%;
+
+        min-width: 0;
+    }
+
+    .card img {
+        width: 100%;
+        max-width: 100%;
+
+        height: auto;
+
+        aspect-ratio: 1.2 / 1;
+
+        object-fit: cover;
+    }
+
+    .card h3 {
+        font-size: 16px;
+    }
+
+
+    /* =========================
+       BROWSE MORE
+    ========================= */
+
+    #BrowseMore {
+        width: calc(100% - 40px);
+        max-width: calc(100% - 40px);
+
+        height: auto;
+
+        margin: 25px 20px;
+
+        padding: 15px 0;
+
+        display: flex;
+        justify-content: space-between;
+    }
+
+
+    /* =========================
+       SIDEBAR
+    ========================= */
+
+    #SidebarCategory,
+    #SidebarServices,
+    #CustomerReviews {
+        width: calc(100% - 40px);
+        max-width: calc(100% - 40px);
+
+        margin: 30px 20px;
+    }
+
+    #SidebarCategory h2,
+    #SidebarServices h2,
+    #CustomerReviews h2 {
+        font-size: 26px;
+    }
+
+    #SidebarCategory a {
+        font-size: 15px;
+    }
+
+    .service p {
+        font-size: 14px;
+    }
+
+    .review-text {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+
+    /* =========================
+       FOOTER
+    ========================= */
+
+    #FooterSection {
+        width: calc(100% - 20px);
+        max-width: calc(100% - 20px);
+
+        height: auto;
+
+        margin: 20px 10px 0;
+
+        padding: 30px 20px;
+
+        display: flex;
+        flex-direction: column;
+
+        gap: 35px;
+    }
+
+    .footer-box {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .footer-box h2 {
+        font-size: 27px;
+    }
+
+    .footer-box p {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    .contact-box {
+        padding-left: 0;
+    }
+
+
+    /* =========================
+       GALLERY
+    ========================= */
+
+    #Gallery {
+        width: 100%;
+        max-width: 100%;
+
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+
+        gap: 10px;
+    }
+
+    #Gallery img {
+        width: 100%;
+        max-width: 100%;
+
+        height: auto;
+
+        aspect-ratio: 1 / 1;
+
+        object-fit: cover;
+    }
+
+
+    /* =========================
+       BOTTOM FOOTER
+    ========================= */
+
+    #BottomFooter {
+        width: calc(100% - 40px);
+        max-width: calc(100% - 40px);
+
+        height: auto;
+
+        margin: 0 20px;
+
+        padding: 20px 0;
+
+        display: flex;
+        flex-direction: column;
+
+        gap: 10px;
+
+        text-align: center;
+    }
+
+    #BottomFooter p {
+        font-size: 12px;
+
+        max-width: 100%;
+
+        overflow-wrap: break-word;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    /* =========================
+       FIX NAVBAR TEXT
+    ========================= */
+
+    #navbar ul {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    #navbar ul li {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        padding: 0;
+        margin: 0;
+    }
+
+    #navbar ul li a {
+        width: 100%;
+        max-width: 100%;
+
+        padding: 0 5px;
+
+        font-size: 12px;
+
+        text-align: center;
+
+        white-space: normal;
+        overflow-wrap: break-word;
+        word-break: break-word;
+    }
+
+
+    /* =========================
+       FIX LEFT CONTENT WIDTH
+    ========================= */
+
+    #LeftContent {
+        width: 100% !important;
+        max-width: 100% !important;
+
+        float: none;
+
+        overflow: hidden;
+    }
+
+
+    /* =========================
+       FIX LEFT CONTENT HEADING
+    ========================= */
+
+    #LeftContent h2 {
+        width: calc(100% - 40px) !important;
+        max-width: calc(100% - 40px) !important;
+
+        margin-left: 20px;
+        margin-right: 20px;
+
+        font-size: 28px;
+
+        white-space: normal;
+        overflow-wrap: break-word;
+        word-break: normal;
+    }
+
+
+    /* =========================
+       FIX LEFT CONTENT PARAGRAPH
+    ========================= */
+
+    #LeftContent > p {
+        width: calc(100% - 40px) !important;
+        max-width: calc(100% - 40px) !important;
+
+        margin-left: 20px;
+        margin-right: 20px;
+
+        white-space: normal;
+        overflow-wrap: break-word;
+    }
+
+
+    /* =========================
+       FIX ABOUT SECTION
+    ========================= */
+
+    #AboutFurniture {
+        width: calc(100% - 40px) !important;
+        max-width: calc(100% - 40px) !important;
+
+        margin-left: 20px;
+        margin-right: 20px;
+
+        overflow: hidden;
+    }
+
+    #AboutFurniture p {
+        width: 100% !important;
+        max-width: 100% !important;
+
+        overflow-wrap: break-word;
+        word-break: normal;
+    }
+
+
+    /* =========================
+       FIX COLLECTION SECTION
+    ========================= */
+
+    #Collections {
+        width: calc(100% - 40px) !important;
+        max-width: calc(100% - 40px) !important;
+
+        margin-left: 20px;
+        margin-right: 20px;
+
+        overflow: hidden;
+    }
+
+    #Collections h2,
+    #Collections p {
+        width: 100%;
+        max-width: 100%;
+
+        overflow-wrap: break-word;
+    }
+
+
+    /* =========================
+       PREVENT ANY HORIZONTAL
+       OVERFLOW INSIDE BODY
+    ========================= */
+
+    #BodySection,
+    #BodyBg,
+    #LeftContent,
+    #RightSidebar {
+        overflow-x: hidden;
+    }
+}
+@media (max-width: 600px) {
+
+    /* =========================
+       FORCE EVERYTHING INSIDE
+       MOBILE SCREEN
+    ========================= */
+
+    html,
+    body {
+        width: 100% !important;
+        max-width: 100% !important;
+        overflow-x: hidden !important;
+    }
+
+    #Page1,
+    #UpperBgImg,
+    #BodyBg,
+    #BodySection,
+    #LeftContent,
+    #RightSidebar {
+        width: 100% !important;
+        max-width: 100% !important;
+        overflow-x: hidden !important;
+    }
+
+
+    /* =========================
+       NAVBAR
+    ========================= */
+
+    #navbar {
+        width: calc(100% - 20px) !important;
+        max-width: calc(100% - 20px) !important;
+
+        margin-left: 10px !important;
+        margin-right: 10px !important;
+
+        height: auto !important;
+
+        display: block !important;
+
+        overflow: hidden !important;
+    }
+
+    #navbar ul {
+        width: 100% !important;
+        max-width: 100% !important;
+
+        height: auto !important;
+
+        margin: 0 !important;
+        padding: 0 !important;
+
+        display: grid !important;
+
+        grid-template-columns: repeat(
+            2,
+            minmax(0, 1fr)
+        ) !important;
+    }
+
+    #navbar ul li {
+        width: 100% !important;
+        max-width: 100% !important;
+
+        min-width: 0 !important;
+
+        margin: 0 !important;
+        padding: 0 !important;
+
+        height: 55px !important;
+
+        display: flex !important;
+        justify-content: center !important;
+        align-items: center !important;
+
+        overflow: hidden !important;
+    }
+
+    #navbar ul li a {
+        width: 100% !important;
+        max-width: 100% !important;
+
+        padding: 0 3px !important;
+
+        text-align: center !important;
+
+        font-size: 12px !important;
+
+        white-space: nowrap !important;
+
+        overflow: hidden !important;
+
+        text-overflow: ellipsis !important;
+    }
+
+
+    /* =========================
+       SEARCH
+    ========================= */
+
+    #searchBox {
+        width: calc(100% - 30px) !important;
+        max-width: calc(100% - 30px) !important;
+
+        margin: 15px !important;
+    }
+
+
+    /* =========================
+       TOP IMAGE
+    ========================= */
+
+    .TopImage {
+        width: calc(100% - 20px) !important;
+        max-width: calc(100% - 20px) !important;
+
+        margin-left: 10px !important;
+        margin-right: 10px !important;
+
+        height: auto !important;
+
+        aspect-ratio: 1120 / 322.68 !important;
+
+        overflow: hidden !important;
+    }
+
+
+    /* =========================
+       BODY HEADINGS
+    ========================= */
+
+    #LeftContent h2 {
+        width: calc(100% - 40px) !important;
+        max-width: calc(100% - 40px) !important;
+
+        margin-left: 20px !important;
+        margin-right: 20px !important;
+
+        font-size: 27px !important;
+
+        white-space: normal !important;
+
+        overflow-wrap: break-word !important;
+
+        word-break: normal !important;
+    }
+
+    #LeftContent p {
+        width: calc(100% - 40px) !important;
+        max-width: calc(100% - 40px) !important;
+
+        margin-left: 20px !important;
+        margin-right: 20px !important;
+
+        white-space: normal !important;
+
+        overflow-wrap: break-word !important;
+    }
+
+
+    /* =========================
+       ABOUT FURNITURE
+    ========================= */
+
+    #AboutFurniture {
+        width: calc(100% - 40px) !important;
+        max-width: calc(100% - 40px) !important;
+
+        margin-left: 20px !important;
+        margin-right: 20px !important;
+
+        overflow: hidden !important;
+    }
+
+    #AboutFurniture p {
+        width: 100% !important;
+        max-width: 100% !important;
+
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+
+        overflow-wrap: break-word !important;
+    }
+
+
+    /* =========================
+       COLLECTIONS
+    ========================= */
+
+    #Collections {
+        width: calc(100% - 40px) !important;
+        max-width: calc(100% - 40px) !important;
+
+        margin-left: 20px !important;
+        margin-right: 20px !important;
+
+        overflow: hidden !important;
+    }
+
+    #Collections h2,
+    #Collections p {
+        width: 100% !important;
+        max-width: 100% !important;
+
+        white-space: normal !important;
+
+        overflow-wrap: break-word !important;
+    }
+
+
+    /* =========================
+       COLLECTION CARDS
+    ========================= */
+
+    #CollectionCards {
+        width: 100% !important;
+        max-width: 100% !important;
+
+        display: grid !important;
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr)) !important;
+
+        gap: 15px !important;
+    }
+
+    .card {
+        width: 100% !important;
+        max-width: 100% !important;
+
+        min-width: 0 !important;
+    }
+
+    .card img {
+        width: 100% !important;
+        max-width: 100% !important;
+
+        height: auto !important;
+    }
+
+
+    /* =========================
+       FOOTER
+    ========================= */
+
+    #FooterSection {
+        width: calc(100% - 20px) !important;
+        max-width: calc(100% - 20px) !important;
+
+        height: auto !important;
+
+        margin-left: 10px !important;
+        margin-right: 10px !important;
+
+        display: flex !important;
+        flex-direction: column !important;
+    }
+
+    .footer-box {
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+
+    #BottomFooter {
+        width: calc(100% - 40px) !important;
+        max-width: calc(100% - 40px) !important;
+
+        margin-left: 20px !important;
+        margin-right: 20px !important;
+    }
+
+}
+
+/* ============================= */
+/* SHOP PAGE - MOBILE PRODUCTS   */
+/* ============================= */
+
+@media (max-width: 600px) {
+
+    .product-card h3 {
+        font-size: 18px;
+        line-height: 1.25;
+    }
+
+    .product-card p {
+        font-size: 14px;
+        line-height: 1.4;
+    }
+
+    .product-card .price {
+        font-size: 16px;
+    }
+
+    .product-card a {
+        font-size: 14px;
+    }
+
+}
+
+/* ============================= */
+/* MOBILE NAVBAR FIX              */
+/* ============================= */
+
+@media (max-width: 600px) {
+
+    #navbar {
+        width: calc(100% - 20px);
+        margin-left: 10px;
+        margin-right: 10px;
+
+        height: auto;
+
+        display: flex;
+        flex-direction: column;
+
+        border-radius: 20px;
+    }
+
+    #navbar ul {
+        width: 100%;
+        height: auto;
+
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+
+        margin: 0;
+        padding: 0;
+    }
+
+    #navbar ul li {
+        width: 100%;
+        height: 58px;
+
+        margin: 0;
+        padding: 0;
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        box-sizing: border-box;
+
+        border-right: 1px solid #E7E7E7;
+        border-bottom: 1px solid #E7E7E7;
+    }
+
+    #navbar ul li a {
+        font-size: 14px;
+        white-space: nowrap;
+    }
+
+    #searchBox {
+        width: calc(100% - 30px);
+        height: 38px;
+
+        margin: 15px;
+
+        box-sizing: border-box;
+    }
+
+    #searchBox input {
+        font-size: 14px;
+    }
+
+    #searchBox button {
+        width: 38px;
+    }
+}
+/* ================================= */
+/* FINAL MOBILE NAVBAR FIX           */
+/* ================================= */
+
+@media (max-width: 600px) {
+
+    #navbar {
+        width: calc(100% - 20px) !important;
+        max-width: 100% !important;
+
+        margin-left: 10px !important;
+        margin-right: 10px !important;
+
+        height: auto !important;
+
+        display: flex !important;
+        flex-direction: column !important;
+
+        box-sizing: border-box !important;
+
+        overflow: hidden !important;
+    }
+
+
+    #navbar ul {
+        width: 100% !important;
+        height: auto !important;
+
+        margin: 0 !important;
+        padding: 0 !important;
+
+        display: grid !important;
+        grid-template-columns: 1fr 1fr !important;
+
+        box-sizing: border-box !important;
+    }
+
+
+    #navbar ul li {
+        width: 100% !important;
+        height: 55px !important;
+
+        margin: 0 !important;
+        padding: 0 5px !important;
+
+        display: flex !important;
+        justify-content: center !important;
+        align-items: center !important;
+
+        box-sizing: border-box !important;
+
+        min-width: 0 !important;
+
+        border-right: 1px solid #E7E7E7;
+        border-bottom: 1px solid #E7E7E7;
+    }
+
+
+    #navbar ul li a {
+        font-size: 13px !important;
+
+        white-space: nowrap !important;
+
+        max-width: 100% !important;
+        overflow: hidden !important;
+        text-overflow: ellipsis !important;
+    }
+
+
+    #searchBox {
+        width: calc(100% - 30px) !important;
+        max-width: 100% !important;
+
+        height: 38px !important;
+
+        margin: 15px !important;
+
+        box-sizing: border-box !important;
+    }
+
+
+    #searchBox input {
+        width: 100% !important;
+
+        font-size: 14px !important;
+
+        box-sizing: border-box !important;
+    }
+
+
+    #searchBox button {
+        width: 38px !important;
+        flex-shrink: 0 !important;
+    }
+}
+
+
+/* Prevent horizontal scrolling on mobile */
+
+@media (max-width: 600px) {
+
+    html,
+    body {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: hidden !important;
+    }
+
+    #Page1 {
+        width: 100% !important;
+        max-width: 100% !important;
+        overflow-x: hidden !important;
+    }
+
+}
+
+
+/* =====================================================
+   FINAL MOBILE RESPONSIVE FIX
+   ===================================================== */
+
+@media (max-width: 600px) {
+
+    html,
+    body {
+        width: 100% !important;
+        max-width: 100% !important;
+        overflow-x: hidden !important;
+    }
+
+    #Page1,
+    #UpperBgImg,
+    #BodyBg,
+    #BodySection,
+    #LeftContent,
+    #RightSidebar {
+        width: 100% !important;
+        max-width: 100% !important;
+        overflow-x: hidden !important;
+    }
+
+    /* ================= NAVBAR ================= */
+
+    #navbar {
+        width: calc(100% - 20px) !important;
+        max-width: calc(100% - 20px) !important;
+        height: auto !important;
+
+        margin-left: 10px !important;
+        margin-right: 10px !important;
+        padding: 0 !important;
+
+        display: flex !important;
+        flex-direction: column !important;
+
+        box-sizing: border-box !important;
+        overflow: hidden !important;
+    }
+
+    #navbar ul {
+        width: 100% !important;
+        max-width: 100% !important;
+        height: auto !important;
+
+        margin: 0 !important;
+        padding: 0 !important;
+
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+
+        box-sizing: border-box !important;
+    }
+
+    #navbar ul li {
+        width: 100% !important;
+        max-width: 100% !important;
+        min-width: 0 !important;
+
+        height: 55px !important;
+
+        margin: 0 !important;
+        padding: 0 !important;
+
+        display: flex !important;
+        justify-content: center !important;
+        align-items: center !important;
+
+        box-sizing: border-box !important;
+        overflow: hidden !important;
+
+        border-right: 1px solid #E7E7E7;
+        border-bottom: 1px solid #E7E7E7;
+    }
+
+    #navbar ul li a {
+        display: block !important;
+
+        width: 100% !important;
+        max-width: 100% !important;
+
+        padding: 0 3px !important;
+
+        text-align: center !important;
+
+        font-size: 13px !important;
+        line-height: 1.2 !important;
+
+        white-space: nowrap !important;
+        overflow: hidden !important;
+        text-overflow: ellipsis !important;
+
+        box-sizing: border-box !important;
+    }
+
+    /* ================= SEARCH ================= */
+
+    #searchBox {
+        width: calc(100% - 30px) !important;
+        max-width: calc(100% - 30px) !important;
+
+        height: 38px !important;
+        margin: 15px !important;
+
+        display: flex !important;
+        box-sizing: border-box !important;
+    }
+
+    #searchBox input {
+        width: 100% !important;
+        min-width: 0 !important;
+        font-size: 14px !important;
+        box-sizing: border-box !important;
+    }
+
+    #searchBox button {
+        width: 38px !important;
+        flex-shrink: 0 !important;
+    }
+
+    /* ================= TOP IMAGE ================= */
+
+    .TopImage {
+        width: calc(100% - 20px) !important;
+        max-width: calc(100% - 20px) !important;
+
+        height: auto !important;
+
+        margin-left: 10px !important;
+        margin-right: 10px !important;
+
+        aspect-ratio: 1120 / 322.68 !important;
+
+        background-size: cover !important;
+        background-position: center !important;
+
+        overflow: hidden !important;
+    }
+
+    /* ================= BODY ================= */
+
+    #BodySection {
+        width: calc(100% - 20px) !important;
+        max-width: calc(100% - 20px) !important;
+
+        margin-left: 10px !important;
+        margin-right: 10px !important;
+
+        min-height: 0 !important;
+        overflow-x: hidden !important;
+    }
+
+    #LeftContent,
+    #RightSidebar {
+        width: 100% !important;
+        max-width: 100% !important;
+        float: none !important;
+        overflow-x: hidden !important;
+    }
+
+    /* ================= TEXT ================= */
+
+    #LeftContent h2 {
+        width: calc(100% - 40px) !important;
+        max-width: calc(100% - 40px) !important;
+
+        margin-left: 20px !important;
+        margin-right: 20px !important;
+
+        font-size: 28px !important;
+        line-height: 1.2 !important;
+
+        white-space: normal !important;
+        overflow-wrap: break-word !important;
+    }
+
+    #LeftContent > p {
+        width: calc(100% - 40px) !important;
+        max-width: calc(100% - 40px) !important;
+
+        margin-left: 20px !important;
+        margin-right: 20px !important;
+
+        font-size: 15px !important;
+        line-height: 1.6 !important;
+
+        white-space: normal !important;
+        overflow-wrap: break-word !important;
+    }
+
+    /* ================= ABOUT ================= */
+
+    #AboutFurniture {
+        width: calc(100% - 40px) !important;
+        max-width: calc(100% - 40px) !important;
+
+        margin-left: 20px !important;
+        margin-right: 20px !important;
+
+        overflow: hidden !important;
+    }
+
+    #AboutFurniture p {
+        width: 100% !important;
+        max-width: 100% !important;
+
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+
+        font-size: 15px !important;
+        line-height: 1.7 !important;
+
+        overflow-wrap: break-word !important;
+    }
+
+    /* ================= COLLECTIONS ================= */
+
+    #Collections {
+        width: calc(100% - 40px) !important;
+        max-width: calc(100% - 40px) !important;
+
+        margin-left: 20px !important;
+        margin-right: 20px !important;
+
+        overflow: hidden !important;
+    }
+
+    #Collections h2,
+    #Collections p {
+        width: 100% !important;
+        max-width: 100% !important;
+
+        white-space: normal !important;
+        overflow-wrap: break-word !important;
+    }
+
+    #CollectionCards {
+        width: 100% !important;
+        max-width: 100% !important;
+
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+
+        gap: 15px !important;
+    }
+
+    .card {
+        width: 100% !important;
+        max-width: 100% !important;
+        min-width: 0 !important;
+    }
+
+    .card img {
+        width: 100% !important;
+        max-width: 100% !important;
+
+        height: auto !important;
+        aspect-ratio: 1.2 / 1 !important;
+        object-fit: cover !important;
+    }
+
+    /* ================= PRODUCT GRID ================= */
+
+    #ProductGrid {
+        width: calc(100% - 40px) !important;
+        max-width: calc(100% - 40px) !important;
+
+        margin-left: 20px !important;
+        margin-right: 20px !important;
+
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+
+        gap: 20px 12px !important;
+    }
+
+    .product-card {
+        width: 100% !important;
+        max-width: 100% !important;
+        min-width: 0 !important;
+    }
+
+    .product-card img {
+        width: 100% !important;
+        max-width: 100% !important;
+
+        height: auto !important;
+        aspect-ratio: 1.5 !important;
+        object-fit: cover !important;
+    }
+
+    .product-card h3,
+    .product-card p,
+    .product-card a {
+        overflow-wrap: break-word !important;
+    }
+
+    /* ================= SIDEBAR ================= */
+
+    #SidebarCategory,
+    #SidebarServices,
+    #CustomerReviews {
+        width: calc(100% - 40px) !important;
+        max-width: calc(100% - 40px) !important;
+
+        margin-left: 20px !important;
+        margin-right: 20px !important;
+    }
+
+    /* ================= FOOTER ================= */
+
+    #FooterSection {
+        width: calc(100% - 20px) !important;
+        max-width: calc(100% - 20px) !important;
+
+        height: auto !important;
+
+        margin-left: 10px !important;
+        margin-right: 10px !important;
+
+        padding: 30px 20px !important;
+
+        display: flex !important;
+        flex-direction: column !important;
+
+        gap: 30px !important;
+
+        box-sizing: border-box !important;
+    }
+
+    .footer-box {
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+
+    #Gallery {
+        width: 100% !important;
+        max-width: 100% !important;
+
+        display: grid !important;
+        grid-template-columns: repeat(3, 1fr) !important;
+
+        gap: 10px !important;
+    }
+
+    #Gallery img {
+        width: 100% !important;
+        max-width: 100% !important;
+
+        height: auto !important;
+        aspect-ratio: 1 / 1 !important;
+        object-fit: cover !important;
+    }
+
+    #BottomFooter {
+        width: calc(100% - 40px) !important;
+        max-width: calc(100% - 40px) !important;
+
+        margin-left: 20px !important;
+        margin-right: 20px !important;
+
+        height: auto !important;
+        padding: 20px 0 !important;
+
+        display: flex !important;
+        flex-direction: column !important;
+
+        gap: 10px !important;
+        text-align: center !important;
+    }
+}
